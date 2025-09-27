@@ -6,7 +6,7 @@
 
 This small service exposes a simple HTTP API to accept an audio URL, (mock) download and "transcribe" the audio, persist the transcription into MongoDB and return the stored record id. It also provides a read endpoint to fetch transcriptions from the last 30 days.
 
-The repository follows a clean structure: controllers/routes, services, models and configuration. Basic error handling and environment configuration are included. A Jest test checks the transcription endpoint behavior.
+The repository follows a clean structure: controllers/routes, services, models and configuration. Basic error handling and environment configuration are included. A Jest test checks the transcription endpoint behavior..
 
 ## Features
 
@@ -111,13 +111,13 @@ Fetches transcriptions created within the last 30 days. 
 "status": true,
 "msg": "Transcriptions fetched successfully.",
 "res": [
-		{
-		"_id": "68d7aed6c76f20fba3e5af65",
-		"audioUrl": "https://www.learningcontainer.com/wp-content/uploads/2020/02/Kalimba.mp3",
-		"transcription": "transcribed text",
-		"createdAt": "2025-09-27T09:31:02.716Z"
-		}
-	]
+        {
+        "_id": "68d7aed6c76f20fba3e5af65",
+        "audioUrl": "https://www.learningcontainer.com/wp-content/uploads/2020/02/Kalimba.mp3",
+        "transcription": "transcribed text",
+        "createdAt": "2025-09-27T09:31:02.716Z"
+        }
+    ]
 }
 ```
 
